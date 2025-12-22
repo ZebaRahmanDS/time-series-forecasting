@@ -60,3 +60,9 @@ from historical data.
 - Compare with machine learning-based forecasting approaches
 - Deploy forecasts using lightweight applications
 
+## Results Summary
+- Implemented baseline ARIMA and Prophet models
+- Compared forecasts using MAE and RMSE
+- Demonstrated strengths and limitations of each approach
+
+
